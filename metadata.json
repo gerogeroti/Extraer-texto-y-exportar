@@ -1,0 +1,5 @@
+{
+  "name": "PDF Region Text Extractor and Renamer",
+  "description": "Upload a multi-page PDF, select a region on one page, and extract text from that same region on all pages. Then, download all pages as PNG files, named with their respective extracted text, bundled in a ZIP archive.",
+  "requestFramePermissions": []
+}
